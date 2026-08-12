@@ -1,0 +1,23 @@
+# Internal working notes, not part of the submission
+PROJECT_HANDOFF.md
+
+# Superseded working copy of the notebook (stale results)
+PV_Fault_Detection_CNN_vs_ViT_p.ipynb
+
+# University template document - not the author's work, not redistributed
+report_build/MSc Project Report Template.docx
+
+# Agent/editor config
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Model artefacts produced by the notebook (regenerable, too large for git)
+artifacts/
+*.pt
+*.ckpt
